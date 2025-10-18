@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: aqua;
+}
+
+.topnav a {
+    float: left;
+    display: block;
+    color: brown;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: rgb(132, 193, 70);
+
+}
+
+.topnav a.active {
+    background-color: rgb(146, 60, 227);
+}
+
+.pimg1 {
+    position: relative;
+    background-image: url("nature5.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%
+}
+
+.section {
+    text-align: center;
+    padding: 50px 80px;
+}
+
+.section-dark {
+    background-color: blueviolet;
+    color: aqua;
+}
+
+.section-light {
+    background-color: rgb(195, 148, 218);
+    color: black
+}
+
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: aliceblue;
+    font-size: medium;
+}
+
+.ptext.border.trans {
+    background-color: transparent;
+}
+
+body {
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: aqua;
+}
+
+.topnav a {
+    float: left;
+    display: block;
+    color: brown;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: rgb(132, 193, 70);
+
+}
+
+.topnav a.active {
+    background-color: rgb(146, 60, 227);
+}
+
+.pimg1 {
+    position: relative;
+    background-image: url("img2.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%
+}
+
+.section {
+    text-align: center;
+    padding: 50px 80px;
+}
+
+.section-dark {
+    background-color: blueviolet;
+    color: aqua;
+}
+
+.section-light {
+    background-color: rgb(195, 148, 218);
+    color: black
+}
+
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: aliceblue;
+    font-size: medium;
+}
+
+.ptext.border.trans {
+    background-color: transparent;
+}
+
+
+.section-dark{
+    text-align: center;
+    background-color: rgb(178, 42, 42);
+    color: white;
+}
+ img#left{
+    float: left;
+}
+
+img#right{
+    float: right;
+}
+
+body{
+    background-color:rgb(229, 229, 143);
+}
